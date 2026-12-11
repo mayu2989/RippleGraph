@@ -89,3 +89,21 @@ RippleGraph is a hackathon release candidate, not a production safety guarantee.
 AI tools including ChatGPT and Claude assisted development, review, testing, documentation and design. The demonstration video uses AI-assisted scripting, editing and stock synthetic narration (Hale, ElevenLabs via Creative Claw), with actual RippleGraph UI previews rather than generated application mockups or a live screen recording. The core demo graph is computed from bundled authored source, not hardcoded animation. Third-party libraries and tools retain their own licenses; see the backend requirements and tool manifests/configuration for dependencies.
 
 Built for the Relate hackathon by Mayuresh Itankar.
+
+## Included Relate database
+
+RippleGraph uses Relate in persistent single-file mode.
+
+An independently verified native demonstration database is included at:
+
+`docs/submission/featured-graph.rl`
+
+- Demo: Order fulfillment
+- Nodes: 133
+- Relationships: 115
+- Persistence across restart: Verified
+- Independent native database readback: Verified
+
+The application generates its own graph revisions at startup and
+stores them in the persistent Docker volume. The included database
+is provided for inspection and does not replace runtime storage.
